@@ -160,7 +160,7 @@ status_t is_convex(int *res, int count, ...) {
     return OK;
 }
 
-int run_t1(int argc, char *argv[]) { //4 вершины для упрощения
+int run_t1(int argc, char *argv[]) {
     if (argc != 10) {
         printf("Invalid number of arguments for -t1\n");
         return 1;
@@ -194,7 +194,7 @@ status_t polynomial(double *res, double x, int n, ...) {
         return INVALID_INPUT;
     va_list ap;
     va_start(ap, n);
-    double result = va_arg(ap, double);   /* старший коэффициент a_n */
+    double result = va_arg(ap, double);
     for (int i = 1; i <= n; ++i) {
         double a = va_arg(ap, double);
         result = result * x + a;
